@@ -1,0 +1,17 @@
+{
+  "balance": 10.0,
+  "transactions": [
+    {
+      "type": "Income",
+      "amount": 20.0,
+      "description": "gh",
+      "date": "2025-08-16 20:13:23"
+    },
+    {
+      "type": "Expense",
+      "amount": 10.0,
+      "description": "fd",
+      "date": "2025-08-16 20:13:31"
+    }
+  ]
+}
